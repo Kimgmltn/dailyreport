@@ -7,3 +7,6 @@ coverage
 .env.local
 .env.*.local
 *.log
+tsconfig.tsbuildinfo
+
+/src/generated/prisma
